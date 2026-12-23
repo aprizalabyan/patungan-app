@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
       tailwindcss(),
       VitePWA({
         registerType: "autoUpdate",
-        includeAssets: ["favicon.svg", "pwa-icon.svg"],
+        includeAssets: ["favicon.svg"],
         manifest: {
           name: "Patungin Aja",
           short_name: "Patungin",
@@ -25,7 +25,7 @@ export default defineConfig(({ mode }) => {
           background_color: "#fafaf9",
           theme_color: "#15803d",
           icons: [
-            { src: "/pwa-icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" },
+            { src: "/favicon.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" },
           ],
         },
         workbox: {
