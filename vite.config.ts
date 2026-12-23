@@ -23,7 +23,7 @@ export default defineConfig(({ mode }) => {
           start_url: "/",
           display: "standalone",
           background_color: "#fafaf9",
-          theme_color: "#15803d",
+          theme_color: "#344c3d",
           icons: [
             { src: "/favicon.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" },
           ],
