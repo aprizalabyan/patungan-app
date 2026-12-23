@@ -95,7 +95,7 @@ export function DashboardPage() {
             <CardHeader
               title="Acara terbaru"
               actions={
-                <Link to="/events" className="text-sm font-medium text-green-700 hover:underline">
+                <Link to="/events" className="text-sm font-medium text-evergreen hover:underline">
                   Lihat semua
                 </Link>
               }

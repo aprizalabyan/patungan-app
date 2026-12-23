@@ -10,7 +10,7 @@ export function ProgressBar({ percent, label = 'Progres pengumpulan' }: Progress
     <div>
       <div className="mb-1 flex justify-between text-sm">
         <span className="text-stone-600">{label}</span>
-        <span className="font-semibold text-green-700 tabular-nums">{percent}%</span>
+        <span className="font-semibold text-evergreen tabular-nums">{percent}%</span>
       </div>
       <div
         role="progressbar"
@@ -21,7 +21,7 @@ export function ProgressBar({ percent, label = 'Progres pengumpulan' }: Progress
         aria-valuetext={`${percent}%`}
         className="h-2.5 overflow-hidden rounded-full bg-stone-100"
       >
-        <div className="h-full rounded-full bg-green-600 transition-all" style={{ width: `${width}%` }} />
+        <div className="h-full rounded-full bg-evergreen transition-all" style={{ width: `${width}%` }} />
       </div>
     </div>
   )

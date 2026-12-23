@@ -67,7 +67,7 @@ export function FriendsPage() {
       hideMobileLabel: true,
       className: 'md:text-right',
       cell: (f) => (
-        <div className="flex gap-2 pt-1 md:justify-end md:pt-0">
+        <div className="flex flex-wrap w-full gap-2 pt-2 md:justify-end md:pt-0 max-md:border-t border-sage/25">
           <Button
             size="sm"
             variant="secondary"
@@ -82,7 +82,7 @@ export function FriendsPage() {
           <Button
             size="sm"
             variant="secondary"
-            className="text-red-700 hover:bg-red-50"
+            className="text-red-700! hover:bg-red-50"
             onClick={() => setDeleting(f)}
             aria-label={`Hapus ${f.name}`}
           >

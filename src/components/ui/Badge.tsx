@@ -6,7 +6,7 @@ import { eventStatusLabel, paymentAccountTypeLabel, paymentStatusLabel, visibili
 export type BadgeTone = 'green' | 'amber' | 'stone' | 'blue'
 
 const tones: Record<BadgeTone, string> = {
-  green: 'bg-green-50 text-green-800 ring-green-600/20',
+  green: 'bg-sage-hint/45 text-evergreen ring-moss/30',
   amber: 'bg-amber-50 text-amber-800 ring-amber-600/20',
   stone: 'bg-stone-100 text-stone-700 ring-stone-500/20',
   blue: 'bg-sky-50 text-sky-800 ring-sky-600/20',

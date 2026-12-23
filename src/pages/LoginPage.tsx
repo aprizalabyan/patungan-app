@@ -55,11 +55,13 @@ export function LoginPage() {
   }
 
   return (
-    <div className="flex min-h-screen flex-col items-center justify-center bg-stone-50 px-4 py-10">
-      <div className="mb-6">
+    <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#f5f7f4] px-4 py-10">
+      <div aria-hidden="true" className="pointer-events-none absolute -left-24 top-12 size-72 rounded-full bg-sage-hint/45 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -right-24 bottom-8 size-80 rounded-full bg-sage/20 blur-3xl" />
+      <div className="relative mb-6">
         <Logo />
       </div>
-      <Card className="w-full max-w-sm p-6">
+      <Card className="relative w-full max-w-sm border-white/90 bg-white/95 p-6 shadow-[0_28px_80px_-42px_rgba(35,53,39,0.38)] sm:p-7">
         <h1 className="text-xl font-semibold text-stone-900">Masuk sebagai bendahara</h1>
         <p className="mt-1 text-sm text-stone-500">Kelola dan catat iuran atau patungan untuk sebuah acara.</p>
         <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-4">
@@ -88,7 +90,7 @@ export function LoginPage() {
           </Button>
         </form>
       </Card>
-      <p className="mt-6 max-w-sm text-center text-xs text-stone-500">
+      <p className="relative mt-6 max-w-sm text-center text-xs text-stone-500">
         Hanya bendahara yang memiliki akun. Teman lain cukup membuka tautan acara publik yang dibagikan.
       </p>
     </div>

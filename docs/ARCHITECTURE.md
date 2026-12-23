@@ -156,13 +156,16 @@ extend them rather than duplicating.
 
 Conventions:
 
-- **Visual language**: neutral stone backgrounds, green accents (`green-700` primary), red for destructive, amber for
-  pending. Utility classes via Tailwind; join conditional classes with `cn()`.
+- **Visual language**: warm neutral backgrounds with a monochromatic sage palette: Evergreen `#344C3D` is the primary
+  action/icon color, with Sage Hint/Mint `#BFCFBB`, Sage `#8EA58C`, and Moss `#738A6E` for soft surfaces, borders and
+  gradients. Keep surfaces readable and restrained; red remains destructive and amber indicates pending. Join
+  conditional classes with `cn()`.
 - **Dialogs**: `Dialog` traps focus, closes on Escape/backdrop (unless `dismissible={false}` during submit), and restores
   focus. Mark the preferred initial focus target with `data-autofocus`. Form dialogs mount their form only while open
   so state resets from fresh props.
-- **Tables**: `DataTable` is one semantic table that reflows into stacked cards below `md`; each cell shows its column
-  header as a label on mobile (`hideMobileLabel` for title/action cells). Do not build a second mobile layout.
+- **Tables**: `DataTable` is one semantic table that reflows into individual sage-accented cards below `md`; each cell
+  shows its column header as a label on mobile (`hideMobileLabel` for title/action cells). Do not build a second mobile
+  layout.
 - **Forms**: controlled inputs, `noValidate`, client validation first (field errors under inputs), then submit. On
   failure show field errors from `getFieldErrors` and a general message from `getErrorMessage` in `InlineError`.
   Required fields use the `required` prop for the asterisk; every input has a visible label.

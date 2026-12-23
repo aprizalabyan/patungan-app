@@ -34,9 +34,12 @@ export function DataTable<T>({ caption, columns, rows, rowKey }: DataTableProps<
           ))}
         </tr>
       </thead>
-      <tbody className="divide-y divide-stone-100 max-md:block">
+      <tbody className="divide-y divide-stone-100 max-md:block max-md:space-y-3 max-md:divide-y-0">
         {rows.map((row) => (
-          <tr key={rowKey(row)} className="align-middle max-md:block max-md:space-y-1.5 max-md:px-4 max-md:py-3">
+          <tr
+            key={rowKey(row)}
+            className="align-middle max-md:block max-md:space-y-2.5 max-md:rounded-2xl max-md:border max-md:border-sage/25 max-md:border-l-[3px] max-md:border-l-evergreen max-md:bg-linear-to-br max-md:from-white max-md:to-sage-hint/20 max-md:m-4 max-md:px-4 max-md:py-3.5 max-md:shadow-[0_10px_28px_-22px_rgba(52,76,61,0.48)]"
+          >
             {columns.map((c) => (
               <td
                 key={c.key}

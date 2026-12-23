@@ -147,7 +147,7 @@ function AddContributionForm({
           ) : items.length === 0 ? (
             <p className="p-3 text-sm text-stone-500">
               {debounced ? 'Tidak ada teman yang cocok.' : 'Belum ada teman.'}{' '}
-              <Link to="/friends" className="font-medium text-green-700 underline">
+              <Link to="/friends" className="font-medium text-evergreen underline">
                 Kelola daftar teman
               </Link>
             </p>
@@ -161,7 +161,7 @@ function AddContributionForm({
                       className={cn(
                         'flex cursor-pointer items-center gap-3 px-3 py-2 text-sm hover:bg-stone-50',
                         already && 'cursor-not-allowed opacity-60',
-                        friendId === f.id && 'bg-green-50',
+                        friendId === f.id && 'bg-sage-hint/35',
                       )}
                     >
                       <input
@@ -171,7 +171,7 @@ function AddContributionForm({
                         checked={friendId === f.id}
                         disabled={already}
                         onChange={() => setFriendId(f.id)}
-                        className="accent-green-700"
+                        className="accent-evergreen"
                       />
                       <span className="flex-1">
                         <span className="font-medium text-stone-900">{f.name}</span>

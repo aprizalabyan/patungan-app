@@ -63,7 +63,7 @@ export function ContributionsTable({
       hideMobileLabel: true,
       className: 'md:text-right',
       cell: (c) => (
-        <div className="flex w-full flex-wrap gap-2 pt-1 md:justify-end md:pt-0">
+        <div className="flex w-full flex-wrap gap-2 pt-2 md:justify-end md:pt-0 max-md:border-t border-sage/25">
           {paymentMode === 'track_status' && <Button
             size="sm"
             variant={c.payment_status === 'paid' ? 'secondary' : 'primary'}
@@ -78,7 +78,7 @@ export function ContributionsTable({
           <Button
             size="sm"
             variant="secondary"
-            className="text-red-700 hover:bg-red-50"
+            className="text-red-700! hover:bg-red-50"
             onClick={() => onDelete(c)}
             aria-label={`Hapus ${c.friend.name} dari acara`}
           >

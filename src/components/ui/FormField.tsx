@@ -13,7 +13,7 @@ const controlClasses = (invalid: boolean) =>
     'placeholder:text-stone-400 focus:outline-none focus:ring-2 disabled:bg-stone-100',
     invalid
       ? 'border-red-400 focus:border-red-500 focus:ring-red-200'
-      : 'border-stone-300 focus:border-green-600 focus:ring-green-200',
+      : 'border-stone-300 focus:border-evergreen focus:ring-sage-hint',
   )
 
 interface FieldShellProps {
@@ -158,7 +158,7 @@ export function CheckboxField({ label, hint, id, ...rest }: CheckboxFieldProps) 
         id={fieldId}
         type="checkbox"
         aria-describedby={hint ? `${fieldId}-hint` : undefined}
-        className="mt-0.5 size-4 rounded border-stone-300 accent-green-700"
+        className="mt-0.5 size-4 rounded border-stone-300 accent-evergreen"
         {...rest}
       />
       <div>

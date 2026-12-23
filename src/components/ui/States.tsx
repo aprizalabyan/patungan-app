@@ -11,7 +11,7 @@ interface EmptyStateProps {
 export function EmptyState({ title, description, action }: EmptyStateProps) {
   return (
     <div className="flex flex-col items-center px-4 py-12 text-center">
-      <div className="mb-3 flex size-12 items-center justify-center rounded-full bg-green-50 text-green-700">
+      <div className="mb-3 flex size-12 items-center justify-center rounded-full bg-sage-hint/40 text-evergreen">
         <svg viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
           <path d="M3 7h18M5 7v11a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7M9 11h6" strokeLinecap="round" />
         </svg>

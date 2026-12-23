@@ -69,9 +69,11 @@ export function EventsPage() {
       hideMobileLabel: true,
       className: 'md:text-right',
       cell: (e) => (
-        <Button size="sm" variant="secondary" onClick={() => navigate(`/events/${e.id}`)} aria-label={`Detail ${e.title}`}>
-          Detail
-        </Button>
+        <div className="flex w-full flex-wrap gap-2 pt-2 md:justify-end md:pt-0 max-md:border-t border-sage/25">
+          <Button size="sm" variant="secondary" onClick={() => navigate(`/events/${e.id}`)} aria-label={`Detail ${e.title}`}>
+            Detail
+          </Button>
+        </div>
       ),
     },
   ]

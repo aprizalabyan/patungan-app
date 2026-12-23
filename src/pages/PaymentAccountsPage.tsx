@@ -71,7 +71,7 @@ export function PaymentAccountsPage() {
       hideMobileLabel: true,
       className: 'md:text-right',
       cell: (a) => (
-        <div className="flex flex-wrap gap-2 pt-1 md:justify-end md:pt-0">
+        <div className="flex w-full flex-wrap gap-2 pt-2 md:justify-end md:pt-0 max-md:border-t border-sage/25">
           <Button
             size="sm"
             variant="secondary"
@@ -87,7 +87,7 @@ export function PaymentAccountsPage() {
             <Button
               size="sm"
               variant="secondary"
-              className="text-red-700 hover:bg-red-50"
+              className="text-red-700! hover:bg-red-50"
               onClick={() => setDeactivating(a)}
               aria-label={`Nonaktifkan rekening ${a.provider_name} ${a.account_name}`}
             >

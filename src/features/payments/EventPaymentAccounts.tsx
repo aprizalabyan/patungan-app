@@ -100,7 +100,7 @@ function PickerBody({
         title="Belum ada rekening"
         description="Tambahkan rekening terlebih dahulu di halaman Rekening."
         action={
-          <Link to="/payment-accounts" className="font-medium text-green-700 hover:underline">
+          <Link to="/payment-accounts" className="font-medium text-evergreen hover:underline">
             Kelola rekening
           </Link>
         }
@@ -165,12 +165,12 @@ function PickerForm({
                 className={cn(
                   'flex items-start gap-3 px-3 py-2.5 text-sm',
                   a.is_active ? 'cursor-pointer hover:bg-stone-50' : 'cursor-not-allowed opacity-60',
-                  selected.has(a.id) && 'bg-green-50',
+                  selected.has(a.id) && 'bg-sage-hint/35',
                 )}
               >
                 <input
                   type="checkbox"
-                  className="mt-1 size-4 accent-green-700"
+                  className="mt-1 size-4 accent-evergreen"
                   checked={selected.has(a.id)}
                   disabled={!a.is_active}
                   onChange={() => toggle(a.id)}

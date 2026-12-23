@@ -16,14 +16,14 @@ export function AppLayout() {
   const navigate = useNavigate()
 
   return (
-    <div className="min-h-screen bg-stone-50">
+    <div className="min-h-screen">
       <a
         href="#konten"
         className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2"
       >
         Lewati ke konten
       </a>
-      <header className="sticky top-0 z-30 border-b border-stone-200 bg-white/90 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-stone-200/80 bg-white/85 shadow-[0_4px_24px_-20px_rgba(30,50,35,0.35)] backdrop-blur-xl">
         <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4">
           <Logo />
           <nav aria-label="Navigasi utama" className="hidden flex-1 gap-1 sm:flex">
@@ -45,7 +45,7 @@ export function AppLayout() {
             </Button>
           </div>
         </div>
-        <nav aria-label="Navigasi utama (seluler)" className="flex gap-1 border-t border-stone-100 px-2 py-1.5 sm:hidden">
+        <nav aria-label="Navigasi utama (seluler)" className="flex gap-1 border-t border-stone-100/80 bg-white/70 px-2 py-1.5 sm:hidden">
           {NAV.map((item) => (
             <NavItem key={item.to} {...item} className="flex-1 justify-center" />
           ))}
@@ -66,7 +66,7 @@ function NavItem({ to, label, end, className }: { to: string; label: string; end
       className={({ isActive }) =>
         cn(
           'flex rounded-lg px-3 py-1.5 text-sm font-medium transition-colors',
-          isActive ? 'bg-green-50 text-green-800' : 'text-stone-600 hover:bg-stone-100 hover:text-stone-900',
+          isActive ? 'bg-sage-hint/55 text-evergreen shadow-sm' : 'text-stone-600 hover:bg-sage-hint/30 hover:text-stone-900',
           className,
         )
       }

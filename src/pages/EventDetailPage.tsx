@@ -81,7 +81,7 @@ export function EventDetailPage() {
             title="Acara tidak ditemukan"
             description="Acara ini mungkin sudah dihapus atau tautannya keliru."
             action={
-              <Link to="/events" className="font-medium text-green-700 hover:underline">
+              <Link to="/events" className="font-medium text-evergreen hover:underline">
                 Kembali ke daftar acara
               </Link>
             }
@@ -100,7 +100,7 @@ export function EventDetailPage() {
     <>
       <PageHeader
         breadcrumb={
-          <Link to="/events" className="text-stone-500 hover:text-green-700">
+          <Link to="/events" className="text-stone-500 hover:text-evergreen">
             ← Daftar acara
           </Link>
         }
@@ -152,7 +152,7 @@ export function EventDetailPage() {
                   to={publicEventPath(e.id)}
                   target="_blank"
                   rel="noopener"
-                  className="inline-flex h-8 items-center px-2 text-sm font-medium text-green-700 hover:underline"
+                  className="inline-flex h-8 items-center px-2 text-sm font-medium text-evergreen hover:underline"
                 >
                   Buka halaman publik ↗
                 </Link>
@@ -218,7 +218,7 @@ export function EventDetailPage() {
                     onClick={() => setFilter(f.value)}
                     className={cn(
                       'rounded-full px-3 py-1 text-sm',
-                      filter === f.value ? 'bg-green-700 text-white' : 'text-stone-600 hover:bg-stone-100',
+                      filter === f.value ? 'bg-evergreen text-white' : 'text-stone-600 hover:bg-sage-hint/30',
                     )}
                   >
                     {f.label}

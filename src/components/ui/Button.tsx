@@ -6,11 +6,11 @@ export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger'
 export type ButtonSize = 'sm' | 'md'
 
 const variants: Record<ButtonVariant, string> = {
-  primary: 'bg-green-700 text-white hover:bg-green-800 focus-visible:outline-green-700',
+  primary: 'bg-evergreen text-white shadow-sm shadow-evergreen/20 hover:bg-moss focus-visible:outline-evergreen',
   secondary:
-    'border border-stone-300 bg-white text-stone-800 hover:bg-stone-50 focus-visible:outline-green-700',
-  ghost: 'text-stone-700 hover:bg-stone-100 focus-visible:outline-green-700',
-  danger: 'bg-red-600 text-white hover:bg-red-700 focus-visible:outline-red-600',
+    'border border-stone-300 bg-white text-stone-800 hover:bg-sage-hint/30 focus-visible:outline-evergreen',
+  ghost: 'text-stone-700 hover:bg-sage-hint/30 focus-visible:outline-evergreen',
+  danger: 'bg-red-700 text-white hover:bg-red-700 focus-visible:outline-red-600',
 }
 
 const sizes: Record<ButtonSize, string> = {

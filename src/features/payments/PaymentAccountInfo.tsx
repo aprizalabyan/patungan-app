@@ -15,7 +15,7 @@ export function PaymentAccountInfo({ account, inactive = false }: { account: Acc
         <PaymentAccountTypeBadge type={account.type} />
         {inactive && <Badge tone="stone">Nonaktif</Badge>}
       </p>
-      <p className="text-sm break-words text-stone-700">
+      <p className="text-sm break-words text-stone-700 max-md:hidden">
         {account.type === 'cash' ? (
           <>Dipegang oleh {account.account_name}</>
         ) : (

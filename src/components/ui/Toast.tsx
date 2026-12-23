@@ -18,7 +18,7 @@ interface ToastApi {
 const ToastContext = createContext<ToastApi | null>(null)
 
 const tones: Record<ToastTone, string> = {
-  success: 'border-green-200 bg-green-50 text-green-900',
+  success: 'border-sage bg-sage-hint text-evergreen',
   error: 'border-red-200 bg-red-50 text-red-900',
   info: 'border-stone-200 bg-white text-stone-900',
 }
