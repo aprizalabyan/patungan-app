@@ -17,7 +17,7 @@ export default defineConfig(({ mode }) => {
         includeAssets: ["favicon.svg"],
         manifest: {
           name: "Patungin Aja",
-          short_name: "Patungin",
+          short_name: "Patungin Aja",
           description: "Kelola dan catat iuran atau patungan untuk suatu acara.",
           lang: "id",
           start_url: "/",
