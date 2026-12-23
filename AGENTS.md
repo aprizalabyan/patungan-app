@@ -79,6 +79,7 @@ Run `npm run typecheck`, `npm test` and `npm run build` before declaring work fi
   `POST .../payment/cancel`); `paid_only` records payment details on contribution creation and cannot be cancelled.
   Both modes use backend summaries and have not been exercised against a live backend.
 - **Not verified end-to-end.** The app has only been tested against mocked responses, not a running backend.
+- PWA offline support is limited to the precached app shell; API data and authentication require a network connection.
 
 When you fix or discover an issue, update this list.
 

@@ -2,13 +2,39 @@
 import { fileURLToPath, URL } from "node:url";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
+import { VitePWA } from "vite-plugin-pwa";
 import { defineConfig, loadEnv } from "vite";
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
 
   return {
-    plugins: [react(), tailwindcss()],
+    plugins: [
+      react(),
+      tailwindcss(),
+      VitePWA({
+        registerType: "autoUpdate",
+        includeAssets: ["favicon.svg", "pwa-icon.svg"],
+        manifest: {
+          name: "Patungin Aja",
+          short_name: "Patungin",
+          description: "Kelola dan catat iuran atau patungan untuk suatu acara.",
+          lang: "id",
+          start_url: "/",
+          display: "standalone",
+          background_color: "#fafaf9",
+          theme_color: "#15803d",
+          icons: [
+            { src: "/pwa-icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" },
+          ],
+        },
+        workbox: {
+          // Cache only the built app shell. API responses (including private financial data) are never cached.
+          navigateFallback: "/index.html",
+          runtimeCaching: [],
+        },
+      }),
+    ],
     resolve: {
       alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) },
     },

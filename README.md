@@ -56,6 +56,15 @@ The app uses client-side routing. `vercel.json` routes `/api/v1/*` requests to `
 page paths to `index.html`. Configure the server-only `BACKEND_API_URL` in Vercel project settings, including the
 `/api/v1` prefix. Keep `VITE_API_BASE_URL` as `/api/v1`; never put the private backend origin in a `VITE_*` variable.
 
+## Progressive web app
+
+The production build includes a web app manifest and a service worker. On supported browsers, install Patungin Aja
+from the browser's install menu; production installation requires HTTPS (localhost is also supported). The service
+worker precaches the built app shell and serves it for navigation while offline. API requests and responses are not
+cached, so event data and authentication still require a network connection; credentials and private financial data
+are never stored for offline use. `npm run dev` does not register the production service worker; use `npm run build`
+and `npm run preview` to check PWA behaviour locally.
+
 ## Project structure
 
 ```

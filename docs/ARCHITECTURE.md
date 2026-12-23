@@ -16,6 +16,15 @@
 Node.js >= 22.22. No global state library: server data lives in TanStack Query, auth in a React context, ephemeral UI
 state in component state, shareable list state in the URL.
 
+## Progressive web app
+
+`vite-plugin-pwa` generates the web manifest and service worker during production builds. The worker precaches the
+static app shell and uses the built `index.html` as the navigation fallback, including for client-side routes. It has
+no runtime API caching: `/api/v1` responses can contain private financial data, and authentication uses a memory-only
+access token plus a backend-managed HttpOnly cookie. Offline mode therefore loads the app shell only; authenticated
+and public data views still need a network connection. The service worker uses automatic updates and is not
+registered by the Vite development server.
+
 TypeScript flags worth knowing (`tsconfig.json`): `strict`, `noUnusedLocals`, `noUnusedParameters`,
 `verbatimModuleSyntax` (use `import type` for type-only imports), `isolatedModules`. Path alias `@/*` → `src/*`
 (also configured in `vite.config.ts`).
